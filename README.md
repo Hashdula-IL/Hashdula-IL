@@ -1,16 +1,16 @@
-## Hi there 👋
+# 🇮🇱 השדולה הישראלית למען קשישים
+### הפלטפורמה הטכנולוגית והחברתית לשיפור איכות החיים בגיל השלישי
 
-<!--
-**Hashdula-IL/Hashdula-IL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+שלום רב! כאן מרוכזת הפעילות הדיגיטלית של השדולה. המטרה שלנו היא להנגיש מידע, זכויות וכלים טכנולוגיים לקשישים ובני משפחותיהם.
 
-Here are some ideas to get you started:
+--## 📢 מה ניתן למצוא כאן?
+- 📚 **מאגר זכויות:** מידע מעודכן על זכויות קשישים בישראל.
+- 🛠️ **כלים דיגיטליים:** פרויקטים להנגשת טכנולוגיה.
+- 🤝 **התנדבות:** הזדמנויות לסיוע בקהילה.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+---## 🔗 הצטרפו אלינו
+- [קבוצת הפייסבוק שלנו]([הדבק כאן את הקישור לקבוצה](https://www.facebook.com/groups/2244544745660851))
+
+---
+*אנחנו פועלים כדי שאף קשיש לא יישאר מאחור.*
